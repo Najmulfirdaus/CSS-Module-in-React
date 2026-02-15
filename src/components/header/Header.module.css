@@ -1,0 +1,9 @@
+.header{
+    background-color:lightseagreen;
+    display:flex;
+    justify-content: space-between;
+
+}
+.btn{
+    background-color: blue;
+}
